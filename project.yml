@@ -91,6 +91,14 @@ sidebar:
         url: "/configuration-analysis.html"
       - title: 实施架构良好的文件系统配置
         url: "/improve-configurations.html"
+      - title: 自定义规则
+        entries:
+        - title: 了解自定义规则
+          url: "/learn-custom-rules.html"
+        - title: 创建自定义规则
+          url: "/create-custom-rule.html"
+        - title: 管理自定义规则
+          url: "/manage-custom-rules.html"
     - title: 跟踪和分析 FSx for ONTAP成本
       url: "/track-costs.html"
     - title: 管理卷
