@@ -61,7 +61,7 @@ link:delete-file-system.html["删除文件系统"]。
 link:add-ha-pairs.html["添加 HA 对"]。
 
 .主 ONTAP 凭据和受限 ONTAP 凭据有什么区别？
-默认情况下，文件系统使用主 ONTAP 凭据，即用于管理文件系统的主凭据。受限凭据仅用于询问我、规则生成器和自定义仪表板等 AI 操作。如果您没有提供受限凭据，Workload Factory 将为这些操作创建只读 ONTAP 凭据。管理凭据需要链接。
+默认情况下，文件系统使用主 ONTAP 凭据，即用于管理文件系统的主凭据。受限凭据仅用于 Ask Me、自定义规则和自定义仪表板等 AI 操作。如果您没有提供受限凭据，Workload Factory 将为这些操作创建只读 ONTAP 凭据。管理凭据需要链接。
 
 link:manage-file-system-settings.html["管理 ONTAP 凭据"]
 
