@@ -2073,7 +2073,6 @@
   <block id="ffd9fc00ab43b8283346c6266e00d684" category="paragraph">架构完善的分析将配置归类为框架的以下支柱：_reliability_、_security_、_operational excellence_、_cost optimization_ 和 _performance efficiency_。</block>
   <block id="820b8f74ad843d1574106ec4cadfc07e" category="section-title">可靠性</block>
   <block id="32293fdcb7dff0798e6d06da4b108ce6" category="paragraph">可靠性可确保工作负载正确、一致地执行其预期功能，即使在发生中断时也是如此。</block>
-  <block id="3bacc0d1986b203b432f61110667b3d7" category="paragraph">备份卷有助于支持数据保留和合规性需求。使用卷备份为数据设置自动备份和保留。</block>
   <block id="b34347ddf6e48f7eb5aee09d6f7b92a6" category="list-text">*跨区域复制*</block>
   <block id="6b684c41f8808f2d21748ed56ee909d7" category="paragraph">源卷的快照策略标签和复制策略标签必须匹配，以确保数据可靠性。</block>
   <block id="2fae32629d4ef4fc6341f1751b405e45" category="section-title">安全性</block>
@@ -2748,7 +2747,6 @@
   <block id="8feb6c8d13e912657481adbe0cafebb3" category="paragraph">NetApp Workload Factory 通过将持续评估与建议见解和补救措施相结合，将最佳实践应用于大型存储、数据库和 VMware 环境。自动化修复可减少人为错误，确保统一管理，并保持整个工作负载基础架构的性能和可靠性。</block>
   <block id="fb7e951a08ddce4b83498e18f05a36da" category="paragraph"><block ref="b0d0cfa49a5b8ebda8e687152ec0aadd" category="inline-link-macro-rx"></block>。</block>
   <block id="72a389467e8e4db775c5a741c5559e79" category="paragraph"><block ref="582f3532371a870cf4bd6406f93d26de" category="inline-link-macro-rx"></block>。</block>
-  <block id="790f3394151f1512273bc61b08727dec" category="paragraph">将卷利用率保持在 80% 以下，以防止潜在的应用程序读/写影响。您可以手动增加容量或使用卷自动增长。</block>
   <block id="8c4934da22211f5267b48cfff0082296" category="paragraph">为了获得最佳性能，请将缓存关系写入模式设置为最适合您的工作负载。写入绕行模式为具有小文件的读取密集型工作负载提供更好的性能，而写回模式为具有大文件的写入密集型工作负载提供更好的性能。</block>
   <block id="2755592dcb98e0fc2a75e14798e12e68" category="paragraph">在缓存卷上启用卷自动调整大小和清理，以保持最佳大小，并将缓存集中在热数据上，以实现最高效率。</block>
   <block id="f40bf749154ab4415270dadb6eb98096" category="paragraph">启用主机可见容量报告，以更好地了解卷级别的存储使用情况。</block>
@@ -2756,7 +2754,6 @@
   <block id="6f7eb4df2a69f930a31e0b1e6d41aa1d" category="paragraph">为数据库主机实例使用的 LUN 配置块设备空间设置，以防止写入失败并提高 FSx for ONTAP 上的空间效率。此配置适用于精简配置卷的建议设置组合：空间预留、空间分配和小数预留。</block>
   <block id="b971cc6cd2b11daebaf9842a9d1e65dd" category="paragraph">为托管数据库实例的 FSx for ONTAP 卷配置精简配置。此方法允许存储的逻辑数据量超过实际可用的物理容量。</block>
   <block id="6dbb8a49c1538ebdedcc12468334fb46" category="paragraph">删除已删除卷的任何手动创建的备份，以及任何超过两周的备份。这些备份不会自动过期，如果您不再需要这些备份用于 SLA 或恢复，可能会增加成本并增加复杂性。</block>
-  <block id="b5ad1c06d1e3c827001a5d86081f1bdb" category="paragraph">删除不再需要的旧的或手动创建的快照。删除它们可以降低成本并减少混乱，特别是在 SLA 或恢复需求不需要它们的情况下。</block>
   <block id="058f4c97fb457003efd47bf8dac18f8b" category="paragraph">重新平衡 FlexGroup 卷以提高效率。横向扩展后，整个卷的容量和工作负载活动可能会变得不均匀。</block>
   <block id="98ee4192cbfc73d968e2c1f61cbdb3dc" category="paragraph">重新平衡您的 FlexVol 卷以提高效率。横向扩展后，整个卷的容量和工作负载活动可能会变得不均匀。</block>
   <block id="c2a622b55f06f11550a3499362e678c9" category="list-text">您必须关联链接才能创建块设备。<block ref="b0d0cfa49a5b8ebda8e687152ec0aadd" category="inline-link-macro-rx"></block>。关联链接后，返回此操作。</block>
@@ -2915,7 +2912,6 @@
   <block id="686258893afc7cbc33af9d0c32b54312" category="paragraph">NetApp Workload Factory 每天分析受支持的云存储部署中的工作负载。该分析提供架构完善的状态、见解和建议。</block>
   <block id="d7ee1f6067100032c0f40e0241fe9a6e" category="paragraph">每日分析完成后，配置在部署的 Well-architected 仪表板中显示为"已优化"或"未优化"。您可以找到按类别组织的配置问题以及相关建议。Workload Factory 可以自动解决某些问题；对于需要手动干预的问题，Workload Factory 提供了详细说明，帮助您实施建议的更改。</block>
   <block id="f967a65feeea9a5eb224969af17f10c0" category="admonition">目前，Workload Factory 不为所有配置提供特定于工作负载的建议。根据特定工作负载需求定制配置。</block>
-  <block id="b5ca8aeb1728c55a82632de4d573b0d2" category="paragraph">对于数据库环境，请使用 NetApp SnapCenter 的应用程序一致性快照，以便在特定时间点为卷数据拍摄准确、可靠的快照。这有助于保持您的应用程序平稳运行并保护您的数据。SnapCenter 使备份更轻松，并帮助您快速、正确地还原数据，减少停机时间并保护您最重要的工作负载。</block>
   <block id="e2119ef621c437914ee4e29d6fb63c5a" category="list-text">*针对 AWS MGN 的配置*</block>
   <block id="21f27afbe2e059e4ff2e37035ed04387" category="paragraph">在将 FSx for ONTAP 文件系统与 AWS MGN 结合使用之前，请先使用所需的 AWS MGN 连接和 API 身份验证设置对其进行配置。</block>
   <block id="bed459e6df93ff6f9fe5d1a77eb803e3" category="paragraph">多余的SSD容量会增加不必要的成本。减少SSD层，同时保持20%的可用空间缓冲区。此操作可能需要数小时到数天，在此期间不支持其他文件系统操作。</block>
@@ -3567,10 +3563,7 @@
   <block id="a72cac3a47b2b2d81c7abd8327ab1f47" category="paragraph">在使用 DNS 的存储虚拟机上至少配置两个 DNS 服务器，在使用 LDAP 的存储虚拟机上至少配置两个 LDAP 服务器。单个 DNS 服务器可能会破坏名称解析和域身份验证。单个 LDAP 服务器可能导致 UNIX 身份查找失败并阻止 NFS 和多协议访问。</block>
   <block id="d53c6928d91e05727a68237a23178943" category="list-text">*数据库 Snapshot 策略*</block>
   <block id="258c750e44ac929e2d433849160bcaa4" category="paragraph">将 SAP HANA、MySQL 和 PostgreSQL 卷的快照策略设置为“无”，以降低存储成本并提高活动数据库数据的性能。</block>
-  <block id="f2f8e79bf6ed23f8826bfa2a78ecad5c" category="paragraph">在卷上启用带有 AI 的 NetApp 自主勒索软件防护 (ARP/AI)，以保护您的卷免受勒索软件威胁。Workload Factory 建议为所有卷启用 ARP/AI。</block>
   <block id="88ecc4dd4c546de687cd9217d5e7043a" category="paragraph">将启动器组（igroup）操作系统类型与主机操作系统匹配，以保持 I/O 对齐并防止性能问题。</block>
-  <block id="0bddddc9a5f60ff4f2f717b4410ee962" category="paragraph">在数据块设备未使用七天后，将数据块设备数据归档到容量池层或删除未使用的数据块设备以降低成本。</block>
-  <block id="e3cbbd9e3a19a7a63306cf078173c55e" category="paragraph">在 NAS 卷未使用 31 天后，将数据归档到容量池层或删除未使用的 NAS 卷以降低成本。</block>
   <block id="30755eed2853f7367fcca5add5ba87f4" category="paragraph">创建自定义规则，以根据组织的标准在 Workload Factory 中检查您的 FSx for ONTAP 资源。用简单的语言描述每条规则，Workload Factory 会将您的请求转化为经过验证的规则。</block>
   <block id="3b428fb12c8fcf790f776e900ea4e763" category="paragraph">请描述所需的检查，以便在规则在您的资源上运行之前对其进行审查。</block>
   <block id="4cc69dd34e7d4e49e0dfa5d839c03b05" category="list-text">选择菜单 <block ref="d1917ed039a7bd34b3d1373e5ffc5ece" category="inline-image-macro-rx" type="image"></block>，然后选择 *精心设计* &gt; *自定义规则*。</block>
@@ -3674,4 +3667,39 @@
   <block id="8e4dacfb945c258df13bc60bbad7d217" category="paragraph"><block ref="8e4dacfb945c258df13bc60bbad7d217" category="inline-link-macro-rx"></block></block>
   <block id="6b3b85bac79cd3ffd392164ad22c434d" category="paragraph">启用冷数据分层以降低 SSD 存储层利用率。将分层策略应用于专注于一般数据存储的每个卷。对于 SAP HANA 主卷以外的数据库卷，在适当情况下启用冷数据分层。对 SAP HANA 数据、日志和共享卷使用“无”分层策略，使活动数据库数据保持在高性能存储上。FSx for ONTAP 持续扫描数据以查找冷数据，并将其移动到容量池层，且不会造成中断。</block>
   <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">2026年11月27日</block>
+  <block id="bd44cd9765969503ae9e7cba442ef57a" category="paragraph">使用 FSx for ONTAP 备份来备份卷，以实施集中管理的自动备份和保留策略。这支持数据保留和合规性需求。</block>
+  <block id="fe76b84307ab401a94c085daf29d2b48" category="paragraph">对于数据库环境，请结合使用 NetApp SnapCenter 和应用程序一致性快照，以便在特定时间点为卷数据拍摄准确、可靠的快照。这有助于保持您的应用程序平稳运行并保护您的数据。SnapCenter 使备份更轻松，并帮助您快速、正确地还原数据，减少停机时间并保护您最重要的工作负载。使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照，通过应用程序一致性快照保护 SAP HANA 数据卷。</block>
+  <block id="71221204af18fb469d7174f96adb6d13" category="list-text">*单一可用区部署*</block>
+  <block id="887a8f9cf3ffb3653885eda92ecd40ac" category="paragraph">将 SAP HANA 数据和日志卷放在单 AZ 文件系统上。可用性区域部署由保存此卷的文件系统设置。</block>
+  <block id="aa29a11fabd29f2d8895ee0a7237c73d" category="list-text">*卷计数*</block>
+  <block id="38f4da416d8f8c37502c225e70313371" category="paragraph">在文件系统达到其卷限制之前，减少文件系统上的卷数量，或停止添加更多卷。达到限制后，Kubernetes 无法创建新的持久卷。</block>
+  <block id="519c97fa33914bdf8c3496a573968772" category="paragraph">在卷上启用带有 AI 的 NetApp 自主勒索软件防护 (ARP/AI)，以保护您的卷免受勒索软件威胁。此建议不适用于 SAP HANA 数据和日志卷，这些卷有其自己的建议。</block>
+  <block id="540103a10a3fce4c520c5e9970c8a9c4" category="list-text">*SAP HANA 的勒索软件防护*</block>
+  <block id="0be765a8a4c30d85165b5da6a1a9286e" category="paragraph">在 SAP HANA 数据和日志卷上禁用 ARP/AI，并使用 SnapCenter 防篡改快照保护它们。ARP/AI 可以保持开启状态<block ref="b61595b5b7b716bd6b8bd21e4fa4a3bf" prefix=" " category="inline-code"></block>。</block>
+  <block id="94252ec3a780f58314c91e97ef4e34dd" category="list-text">*Kubernetes iSCSI 后端的双向 CHAP*</block>
+  <block id="33abb23bb89c7fd6e6403f57410fd19d" category="paragraph">对 Trident iSCSI 后端使用双向 CHAP 身份验证，以确保 iSCSI 启动程序和目标相互进行身份验证。这可以防止未经授权的主机针对存储 VM 建立 iSCSI 会话。</block>
+  <block id="074ce34f8784833eb1e01d98e7de1c2b" category="paragraph">将卷利用率保持在 80% 以下，以防止潜在的应用程序读/写影响。您可以手动增加容量或使用卷自动增长。对于支持 Kubernetes 持久卷的卷，请扩展 PVC 或使用 Trident Autogrow 策略，而不是调整存储上的卷的大小。</block>
+  <block id="17a183ee5c2a455937989091c69ca48d" category="list-text">*专用 Kubernetes storage VM*</block>
+  <block id="aeb9ac6a931deb0972004e13a0b50cbd" category="paragraph">为 Kubernetes 工作负载使用专用存储 VM。将 Kubernetes 存储分开可以更轻松地管理，简化策略设置，并有助于确保存储设置的一致性。</block>
+  <block id="cda666ef2738f6e75ec1b0e964091188" category="list-text">*将 Trident 用于 Kubernetes 持久卷*</block>
+  <block id="debd05973f44f19e6ad84f55058a3e18" category="paragraph">使用 NetApp Trident 配置 Kubernetes 持久卷，以便 Kubernetes 管理整个卷生命周期。</block>
+  <block id="59fd0586032d5d68046bcd8d7caa7feb" category="list-text">*SAP HANA 专用存储虚拟机*</block>
+  <block id="9d1397f303ac3d515c34009b1796e078" category="paragraph">使用专用于 SAP HANA 的存储虚拟机，使 HANA I/O 与其他工作负载保持独立。</block>
+  <block id="0c5ec324f5cb864697701416eb2c1e54" category="paragraph">删除不再需要的旧快照或手动创建的快照。删除它们可以降低成本并减少混乱，特别是在您的 SLA 或恢复需求不需要它们的情况下。对于 Kubernetes 卷快照，请在 Kubernetes 中删除 VolumeSnapshot，以便 Kubernetes 和存储保持同步。</block>
+  <block id="1d0895216c8bf1d2b9c8f633c0743de6" category="paragraph">在数据块设备未使用七天后，将数据块设备数据归档到容量池层或删除未使用的数据块设备以降低成本。对于支持 Kubernetes 持久卷的块设备，请在 Kubernetes 中归档数据或删除持久卷。</block>
+  <block id="e4a168105f8ff7efd6344ffb2a77c8a2" category="paragraph">NAS 卷未使用 31 天后，将数据归档到容量池层或删除未使用的 NAS 卷以降低成本。对于支持 Kubernetes 持久卷的卷，请在 Kubernetes 中归档数据或删除持久卷。</block>
+  <block id="83cbcf4b80e044aa5f2a8c6b4a5b812f" category="list-text">*Trident 配置模型*</block>
+  <block id="b5f2a23fcf195059c5ea19f95799b169" category="paragraph">针对大规模 Kubernetes 环境使用 Trident NAS Economy 配置，以提高存储效率并降低卷管理开销。</block>
+  <block id="8610132d5e8d6249e21706d2115a1923" category="list-text">*Kubernetes 持久卷的 QoS 策略*</block>
+  <block id="b00f41a69bca5004a73630e9fd4100c3" category="paragraph">对 Kubernetes 持久卷使用 QoS 策略，以便一个工作负载不会占用太多存储空间，并且应用程序性能保持一致。</block>
+  <block id="10a144e6ea158b01230784c745de1800" category="list-text">*NFS TCP 最大传输大小*</block>
+  <block id="f9215a79b921b60e4a32253c45b4a3b4" category="paragraph">在为 SAP HANA 提供服务的存储虚拟机上，将 NFS TCP 最大传输大小设置为<block ref="4a1d32eb84d870d67d7c850ddfb7beb8" prefix=" " category="inline-code"></block>。</block>
+  <block id="b721e046da11b1a5f243add548f9dd16" category="list-text">*用于数据和日志卷的独立存储虚拟机*</block>
+  <block id="57da2fd0ea18d53ccff86181aae0b1a7" category="paragraph">从不同的存储虚拟机提供 SAP HANA 数据和日志卷。无需支付额外费用。</block>
+  <block id="0edf3007cdeace1ff1ce09f736b1fe97" category="list-text">*卷样式*</block>
+  <block id="cc88c67b0d189586eeedd9d720602be2" category="paragraph">将 FlexVol 卷用于 SAP HANA 数据、日志和共享。</block>
+  <block id="008318c562613ec9cb726f8a329c3188" category="list-text">*专用卷*</block>
+  <block id="e189c333962545340642fba6bd3149c2" category="paragraph">为 SAP HANA 数据、日志和共享创建单独的卷。<block ref="07f171ac303b8ba0315395f16787cbcd" prefix=" " category="inline-code"></block> 和 <block ref="e0f3b24325a23b181dd85df97e9bff05" prefix=" " category="inline-code"></block> 各自需要独立的卷。<block ref="b61595b5b7b716bd6b8bd21e4fa4a3bf" prefix=" " category="inline-code"></block> 和 <block ref="ff0c9bc404603e49b1b7a997946668c1" prefix=" " category="inline-code"></block> 可以共享一个卷。</block>
+  <block id="5dfa35dc1dc2cbd9769017d0250a31d9" category="list-text">*子网布局*</block>
+  <block id="cbb311b75b82ef4c8b96d795258fbed1" category="paragraph">将运行 SAP HANA 的 EC2 实例部署在与存储该卷的文件系统（文件系统的首选子网）相同的子网中。</block>
 </blocks>
